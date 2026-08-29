@@ -1,0 +1,2 @@
+alert_id,predicted_attack_type,classifier_confidence
+22755,Generic,0.9999999

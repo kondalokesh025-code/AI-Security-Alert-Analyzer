@@ -1,0 +1,11 @@
+Analysis,Backdoor,DoS,Exploits,Fuzzers,Generic,Reconnaissance,Shellcode,Worms
+proto_udp,proto_udp,ct_srv_dst,proto_udp,service_-,service_dns,sbytes,service_-,smean
+smean,synack,proto_udp,ct_srv_dst,sbytes,sbytes,smean,ct_src_dport_ltm,sbytes
+sbytes,smean,smean,smean,ct_dst_src_ltm,ct_src_ltm,dbytes,sbytes,ct_srv_src
+dload,ct_src_dport_ltm,ct_srv_src,sttl,dur,smean,sloss,dbytes,service_http
+ct_dst_src_ltm,ct_src_ltm,sbytes,service_dns,dloss,ct_dst_src_ltm,proto_udp,smean,dmean
+stcpb,sload,ct_dst_src_ltm,ct_src_ltm,smean,ct_dst_ltm,ct_srv_src,ct_dst_src_ltm,stcpb
+ct_srv_dst,ct_dst_src_ltm,djit,dloss,ct_srv_dst,sload,ct_dst_src_ltm,proto_udp,ackdat
+dbytes,sbytes,dbytes,ct_dst_sport_ltm,proto_udp,ct_srv_dst,ct_src_dport_ltm,ct_dst_ltm,ct_dst_src_ltm
+response_body_len,ct_dst_sport_ltm,tcprtt,ct_dst_src_ltm,dmean,ct_src_dport_ltm,ackdat,sttl,ct_src_ltm
+ackdat,dload,stcpb,sbytes,dbytes,ct_srv_src,ct_dst_ltm,synack,sttl

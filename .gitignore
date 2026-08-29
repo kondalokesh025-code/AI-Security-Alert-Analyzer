@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.env
+virenv/
+data/UNSW_NB15_training-set.csv 
+data/UNSW_NB15_testing-set.csv 
+data/processed/X_train.csv 
+data/processed/X_train.csv 
+data/processed/X_test.csv 
